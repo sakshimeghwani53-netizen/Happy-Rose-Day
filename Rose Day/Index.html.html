@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Rose Day ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff4e50, #f9d423);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+    .container { padding: 60px 20px; animation: fadeIn 2s ease; }
+    @keyframes fadeIn { from{opacity:0} to{opacity:1} }
+    h1 { font-size: 3rem; margin-bottom: 10px; }
+    h2 { font-weight: 300; margin-bottom: 30px; }
+    .rose { font-size: 80px; animation: float 3s ease-in-out infinite; }
+    @keyframes float { 0%{transform:translateY(0)} 50%{transform:translateY(-15px)} 100%{transform:translateY(0)} }
+    .card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 500px;
+      margin: 40px auto;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    .heart { color:#ff2d55; font-size:30px; animation:beat 1s infinite; }
+    @keyframes beat { 0%{transform:scale(1)} 50%{transform:scale(1.2)} 100%{transform:scale(1)} }
+    button {
+      background:white; color:#ff4e50; border:none;
+      padding:12px 26px; font-size:16px; border-radius:30px;
+      cursor:pointer; margin-top:20px;
+    }
+    button:hover { background:#ffe3e3; }
+    video { width:100%; border-radius:15px; margin-top:15px; }
+    .hidden-msg { display:none; margin-top:15px; }
+    footer { margin-top:50px; font-size:14px; opacity:0.8; }
+  </style>
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio autoplay loop>
+    <source src="tum-mere-ho.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <div class="rose">🌹</div>
+    <h1>Happy Rose Day</h1>
+    <h2>To the one I choose, every single day.</h2>
+
+    <div class="card">
+      <h3> 💌</h3>
+      <p>
+        I want to spend every Rose Day from now on with you.
+        Not just Rose Day but every single day with you.
+        So, be prepared to get irritated by me. 
+        PS : Your whole life's gonnaa be mess now.
+        You just have time till the end of this website to backout.
+      </p>
+      <p class="heart">❤️</p>
+      <button onclick="document.getElementById('secret').style.display='block'">
+        Click to know how i feel 🤫
+      </button>
+      <div id="secret" class="hidden-msg">
+        <p>Well, TBH I hate you for a lot of things that you do that I don't like at all.
+          But my fucking heart loves you much more than any hate I have in my mind.
+          Every day I wake up I think of two things :-
+          What would you need today? & How can I help to fulfill that?
+          So, in short my whole life revolves around you now.
+          I dont know if you remember or not but during our vrindavan trip
+          you said I want someone whose life revolves around me.
+          And I denied.
+          But it happened.
+          And I love it.
+          I love you.
+          .</p>
+      </div>
+    </div>
+
+    <div class="card">
+  <h3>Our Moments 🎥</h3>
+
+  <video controls>
+    <source src="video1.mp4" type="video/mp4">
+  </video>
+  <p>This moment made me realise how badly I am in love with your smile. ❤️</p>
+
+  <video controls>
+    <source src="video2.mp4" type="video/mp4">
+  </video>
+  <p>We were so Fucking cute 🥹</p>
+
+  <video controls>
+    <source src="video3.mp4" type="video/mp4">
+  </video>
+  <p>How Can we forget this! Still the fav video of us. 🌹</p>
+</div>
+
+    <div class="card">
+      <h3>Before You Go… 🥹</h3>
+      <p>
+        Loving you has been my easiest decision.
+        And I have just one last thing to ask you.
+      </p>
+      <a href="page2.html"><button>One More Thing →</button></a>
+    </div>
+
+    <footer>
+      Made with love 💕 | Just for you<br>
+      From someone who tried coding just to see you smile.
+    </footer>
+  </div>
+
+</body>
+</html>
